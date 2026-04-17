@@ -1,0 +1,10 @@
+# Requirements
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+wfdb
+neurokit2
+jupyter
